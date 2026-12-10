@@ -57,14 +57,12 @@ The paper scans all OTU–host gene pairs in rectal and ileal biopsies from 64 p
 
 | | Rectum | Ileum |
 |---|---|---|
-| OTUs after filtering | 183 | 173 |
 | OTUs analyzed (zeros in more than 0% and less than 80% of samples) | 119 | 122 |
 | Host genes | 21,849 | 22,210 |
 | Pairs tested (after the `r0 = 0.95` filter) | 2,501,140 | 2,536,493 |
 | Significant pairs (Benjamini–Hochberg adjusted p < 0.05) | 9,321 | 7,710 |
 
-With 20 permutations, each tissue takes about 6–10 minutes on 6 cores of an Apple M2 laptop (8 GB memory).
-The OTUs are divided among the cores, so more cores shorten the run.
+With 20 permutations, each tissue takes less than 3 minutes on 16 cores.
 
 ## Maintainer
 Yiran Song
