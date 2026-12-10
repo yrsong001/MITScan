@@ -62,7 +62,7 @@ The paper scans all OTU–host gene pairs in rectal and ileal biopsies from 64 p
 | Pairs tested (after the `r0 = 0.95` filter) | 2,501,140 | 2,536,493 |
 | Significant pairs (Benjamini–Hochberg adjusted p < 0.05) | 9,321 | 7,710 |
 
-With 20 permutations, each tissue takes less than 3 minutes on 16 cores.
+With 20 permutations, each tissue takes under 75 seconds on 64 cores.
 
-## Maintainer
-Yiran Song
+## Maintainers
+Yiran Song, Yajing Hao
