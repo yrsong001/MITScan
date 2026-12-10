@@ -2,7 +2,8 @@
 
 The R package for the method described in
 
-> Hao Y, Song Y, Kafri T, Zou F. *MITScan*: Score-Based Genome-Wide Association Analysis of the Microbiome and Host Transcriptome. *GENETICS* (in press). [Link to be added on publication.]
+> Hao Y\*, Song Y\*, Kafri T, Zou F. *MITScan*: Score-Based Genome-Wide Association Analysis of the Microbiome and Host Transcriptome. *GENETICS* (in press). [Link to be added on publication.]
+> \*Co-first authors.
 
 ![Schematic Representation of MITScan Workflow](./images/MITScan.png)
 
