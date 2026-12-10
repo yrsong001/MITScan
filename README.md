@@ -54,8 +54,5 @@ It returns one row per host gene–OTU pair with columns `X` (host gene), `Y` (O
 
 The code that reproduces the analyses in the paper from the IBDMDB data is at <https://github.com/yrsong001/MITScan_analysis>.
 
-## Authors
-Yajing Hao, Yiran Song, Fei Zou
-
 ## Maintainer
 Yiran Song <yrsong001@gmail.com>
