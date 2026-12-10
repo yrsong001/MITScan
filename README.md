@@ -1,5 +1,9 @@
 # MITScan: Score-Based Genome-Wide Association Analysis of the Microbiome and Host Transcriptome
 
+The R package for the method described in
+
+> Hao Y, Song Y, Kafri T, Zou F. *MITScan*: Score-Based Genome-Wide Association Analysis of the Microbiome and Host Transcriptome. *GENETICS* (in press). [Link to be added on publication.]
+
 ![Schematic Representation of MITScan Workflow](./images/MITScan.png)
 
 ## Overview
@@ -63,6 +67,10 @@ The paper scans all OTU–host gene pairs in rectal and ileal biopsies from 64 p
 | Significant pairs (Benjamini–Hochberg adjusted p < 0.05) | 9,321 | 7,710 |
 
 With 20 permutations, each tissue takes under 75 seconds on 64 cores.
+
+## License
+
+GPL-3
 
 ## Maintainers
 Yiran Song, Yajing Hao
